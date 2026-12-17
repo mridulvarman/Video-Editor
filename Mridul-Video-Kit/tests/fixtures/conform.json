@@ -1,0 +1,7 @@
+{
+  "duration": 10,
+  "cuts": [[3, 5]],
+  "captions": [{"start": 5.5, "end": 7, "text": "The next thought."}],
+  "overlays": [{"start": 2, "end": 6, "id": "portrait"}],
+  "sounds": [{"start": 4, "id": "removed"}, {"start": 6, "id": "paper"}]
+}

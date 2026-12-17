@@ -1,0 +1,38 @@
+[
+  {
+    "use": "Editorial voice-led short",
+    "engine": "mridul-motion",
+    "preset": "editorial",
+    "fps": 24
+  },
+  {
+    "use": "Illustrated voice-led short",
+    "engine": "mridul-motion",
+    "preset": "paper",
+    "fps": 30
+  },
+  {
+    "use": "Talking head with cuts and graphics",
+    "engine": "ai-video-editor",
+    "preset": "16:9",
+    "fps": null
+  },
+  {
+    "use": "Procedural poetry",
+    "engine": "paper-thread",
+    "preset": "vertical",
+    "fps": 30
+  },
+  {
+    "use": "Documentary reconstruction",
+    "engine": "editor-v1",
+    "preset": "16:9",
+    "fps": null
+  },
+  {
+    "use": "HTML composition",
+    "engine": "hyperframes",
+    "preset": "custom",
+    "fps": null
+  }
+]

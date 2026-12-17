@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mridul Motion"
+  short_description: "Make If I Live illustrations or MAN editorial voiceover films"
+  default_prompt: "Use $mridul-motion to turn this voiceover into a vertical short with original artwork and synchronized sound."

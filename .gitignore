@@ -1,0 +1,23 @@
+# Project media and working revisions
+/Projects/
+/Video 1/
+/video-2/
+
+# Local runtimes, build artifacts and caches
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+
+# Machine-local settings and credentials
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+.vscode/
+*.pem
+*.key

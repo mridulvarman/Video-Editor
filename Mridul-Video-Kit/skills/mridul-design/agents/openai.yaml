@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mridul Design"
+  short_description: "Design interfaces and motion graphics, then refine the copy"
+  default_prompt: "Use $mridul-design to design or review this work and remove generic styling and writing."

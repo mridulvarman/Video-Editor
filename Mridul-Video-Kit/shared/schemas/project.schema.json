@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema",
+    "projectId",
+    "engine",
+    "enginePreset",
+    "source",
+    "output"
+  ],
+  "properties": {
+    "schema": {
+      "const": "mvid-kit/project/2.0"
+    },
+    "projectId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "engine": {
+      "const": "mridul-motion"
+    },
+    "enginePreset": {
+      "enum": [
+        "editorial",
+        "paper"
+      ]
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "media",
+        "sha256"
+      ],
+      "properties": {
+        "media": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^([a-f0-9]{64})?$"
+        }
+      }
+    },
+    "output": {
+      "type": "object",
+      "required": [
+        "width",
+        "height",
+        "fps"
+      ],
+      "properties": {
+        "width": {
+          "const": 1080
+        },
+        "height": {
+          "const": 1920
+        },
+        "fps": {
+          "enum": [
+            24,
+            30
+          ]
+        }
+      }
+    }
+  }
+}
